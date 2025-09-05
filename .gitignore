@@ -1,0 +1,24 @@
+# Dependencies
+node_modules
+
+# Vite/esbuild temporary config files
+# These are generated when Vite's Node loader transpiles the .mts config
+vite.config.mts.timestamp-*.mjs
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE and OS files
+.vscode
+.idea
+.DS_Store
+Thumbs.db

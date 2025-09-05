@@ -1,0 +1,16 @@
+{
+  "name": "bun-vite-crash-repro",
+  "private": true,
+  "scripts": {
+    "crash": "npx vite"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.0.0-alpha.17",
+    "lucide-solid": "0.536.0",
+    "solid-js": "^1.9.7",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "vite-plugin-solid": "^2.11.7",
+    "vite-tsconfig-paths": "^5.1.4"
+  }
+}
